@@ -12,9 +12,14 @@ Buildroot will be the target build system used for this project.
 
 I have a Raspberry Pi 4b that I'll utilize for this project. While a much lower spec SBC would be more than enough for this use case I'll utilize the hardware I already own.
 
+Full hardware list:
+* ADS1115
+* Capacitive Soil Moisture Sensor (TL555)
+* Raspberry Pi 4b
+
 # Open Source Projects Used
 
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+TBD: On any additional open source projects that will be utilized.
 
 # Previously Discussed Content
 
