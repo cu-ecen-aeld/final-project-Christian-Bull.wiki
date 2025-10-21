@@ -1,4 +1,4 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
+Project Overview page for Christian's ECEA-5307 final project
 
 # Overview
 
@@ -42,11 +42,11 @@ We request X additional repositories for application Y and Z.
 
 # Group Overview
 
-TBD: Fill in this section for group projects, delete it for individual projects
+N/A
 
 # Team project members:
 
-TBD: list members. List high level role in the project for each member
+N/A
 
 # Schedule Page
 https://github.com/users/Christian-Bull/projects/3
