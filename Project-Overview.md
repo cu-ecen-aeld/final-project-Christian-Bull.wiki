@@ -40,13 +40,9 @@ N/A
 
 # Source Code Organization
 
-TBD: Modify the content below:
+Buildroot Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-Christian-Bull
 
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+Capacitive Soil Moisture Sensor driver code will be hosted in in a repository at [TBD]
 
 # Team project members:
 
