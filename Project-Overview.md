@@ -48,13 +48,9 @@ ApplicationX code will be hosted in in a repository at [TBD]
 
 We request X additional repositories for application Y and Z.
 
-# Group Overview
-
-N/A
-
 # Team project members:
 
-N/A
+Christian Bull
 
 # Schedule Page
 https://github.com/users/Christian-Bull/projects/3
