@@ -2,17 +2,15 @@ Project Overview page for Christian's ECEA-5307 final project
 
 # Overview
 
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+This project will utilize Capacitive Soil Moisture Sensors connected to a raspberry pi to monitor the soil moisture for indoor plants. With the variable weather and humidity here in the front range of Colorado, caring for fickle house plants can be a challenge at times. Utilizing soil moisture sensors to track data and set reminders when and how much to water certain house plants sounds like a fun challenge that utilizes a lot of the topics and technologies we've covered in the content of this course. 
 
 # Target Build System
 
-TBD: Mention whether you plan to use buildroot or Yocto.
+Buildroot will be the target build system used for this project.
 
 # Hardware Platform
 
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
-
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+I have a Raspberry Pi 4b that I'll utilize for this project. While a much lower spec SBC would be more than enough for this use case I'll utilize the hardware I already own.
 
 # Open Source Projects Used
 
