@@ -4,6 +4,10 @@ Project Overview page for Christian's ECEA-5307 final project
 
 This project will utilize Capacitive Soil Moisture Sensors connected to a raspberry pi to monitor the soil moisture for indoor plants. With the variable weather and humidity here in the front range of Colorado, caring for fickle house plants can be a challenge at times. Utilizing soil moisture sensors to track data and set reminders when and how much to water certain house plants sounds like a fun challenge that utilizes a lot of the topics and technologies we've covered in the content of this course. 
 
+
+<img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/5e8bc408-2ada-4b53-a4f4-1f4c4b9f9a14" />
+
+
 # Target Build System
 
 Buildroot will be the target build system used for this project.
