@@ -7,6 +7,7 @@ This project will utilize Capacitive Soil Moisture Sensors connected to a raspbe
 
 <img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/5e8bc408-2ada-4b53-a4f4-1f4c4b9f9a14" />
 
+* note - each component already has labeling on the component itself
 
 # Target Build System
 
