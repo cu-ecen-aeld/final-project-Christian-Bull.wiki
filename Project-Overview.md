@@ -46,7 +46,7 @@ N/A
 
 Buildroot Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-Christian-Bull
 
-Capacitive Soil Moisture Sensor driver code will be hosted in in a repository at [TBD]
+Capacitive Soil Moisture Sensor driver code will be hosted in in a repository at https://github.com/Christian-Bull/soil-moisture-sensor
 
 # Team project members:
 
