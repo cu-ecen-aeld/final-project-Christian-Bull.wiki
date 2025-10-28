@@ -38,6 +38,9 @@ This project will utilize the following content discussed in this course special
 
 TBD: No new content is anticipated in this project
 
+Edit:
+Using buildroot to create an image for an RPI is introducting a few additional topics. Primarily related to ensuring certain device drivers/firmware is present in the image to handle the specifics of a raspberry pi.
+
 # Shared Material
 
 N/A
