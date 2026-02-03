@@ -8,9 +8,9 @@ See <TODO: insert link to video>
 
 The video demonstrates:
 
-    Setup of buildroot repository
-    Assembling target system and connecting moisture sensor
-    Reading sensor value and webserver
+* Setup of buildroot repository
+* Assembling target system and connecting moisture sensor
+* Reading sensor value and webserver
 
 ## Challenges
 
