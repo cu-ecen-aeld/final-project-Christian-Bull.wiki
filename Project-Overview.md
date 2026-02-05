@@ -9,6 +9,8 @@ This project will utilize Capacitive Soil Moisture Sensors connected to a raspbe
 
 * note - each component already has labeling on the component itself
 
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/59b4160f-9b49-43be-8d06-763d2e2491c8" />
+
 # Target Build System
 
 Buildroot will be the target build system used for this project.
