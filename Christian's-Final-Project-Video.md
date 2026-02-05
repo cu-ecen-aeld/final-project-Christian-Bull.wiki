@@ -24,6 +24,5 @@ My most difficult challenge when implementing this project were:
 
 The most important topics I learned from this project were:
 
-    Lesson 1
-    Lesson 2
-    ...
+* The most important lesson learned was to have a testing process with as minimal lead time as possible. During the course we used VM's/QEMU to test images that our buildroot repo created. I encountered quite a few obstacles when trying to use QEMU for rpi images. Ultimately I wasn't able to test my image on my host machine. Which resulted in a lot of lost time while testing changes. Over time I optimized my testing process and only flashed and booted an image if I couldn't verify a change via the rootfs in my buildroot's output folder. In the future I'd ensure I have a testing process that utilizes QEMU/VM's to test my image.
+* Another lesson learned is knowing which strategy to use with buildroot. For custom configurations there are typically multiple ways to go about a change. I tried prioritizing buildroot's config to make an changes or customizations, such as additional packages or hardware settings and only utilized rootfs overlays or custom scripts if something wasn't an option in buildroot.
